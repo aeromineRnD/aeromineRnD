@@ -1,7 +1,7 @@
 # AeroMine R&D
 
 **Drone Intelligence for Engineering & Construction**  
-[Athens, Greece](https://www.aeromine.info/) | Precision Aerial Surveying
+[Athens, Greece](https://www.aeromine.gr/en) | Precision Aerial Surveying
 
 Advanced drone services delivering high-resolution imagery, 3D modeling, volume calculations (0.01m accuracy), and 4D construction monitoring.
 
@@ -13,10 +13,10 @@ Advanced drone services delivering high-resolution imagery, 3D modeling, volume 
 
 | Service | Description |
 |---------|-------------|
-| Aerial Imagery & Video | Precision visuals for engineering insights. [Portfolio](https://www.aeromine.info/portfolio-collections/my-portfolio/photos) |
-| 3D Modeling | Point cloud data integrated with design software. [Portfolio](https://www.aeromine.info/portfolio-collections/my-portfolio/3d-models) |
-| Area & Volume Calculation | 0.01m accuracy measurements. [Portfolio](https://www.aeromine.info/portfolio-collections/my-portfolio/aeria-volume-measurement) |
-| 4D Build Vision | Real-time construction progress tracking. [Portfolio](https://www.aeromine.info/portfolio-collections/my-portfolio/3d-models) |
+| Aerial Imagery & Video | Precision visuals for engineering insights. [Portfolio](https://www.aeromine.gr/en/work) |
+| 3D Modeling | Point cloud data integrated with design software. [Portfolio](https://www.aeromine.gr/en/work) |
+| Area & Volume Calculation | 0.01m accuracy measurements. [Portfolio](https://www.aeromine.gr/en/work) |
+| 4D Build Vision | Real-time construction progress tracking. [Portfolio](https://www.aeromine.gr/en/work) |
 
 ## R&D Projects
 
