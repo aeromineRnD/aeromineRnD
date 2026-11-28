@@ -28,6 +28,10 @@ A drone survey records the geometry and the appearance of a site. Then it gets z
 
 So we run every site through the same engine, and it ends in something anyone can open.
 
+> **End to end, one team.** We fly it, process it, build the viewer and host it. Nothing is handed to a subcontractor along the way.
+>
+> **Your client needs no software.** No download, no licence, no plugin: they get a link and open it on a phone or a laptop.
+
 ## One engine: capture, model, twin.
 
 <p align="center">
@@ -77,13 +81,19 @@ So we run every site through the same engine, and it ends in something anyone ca
   <code>DWG</code> <code>DXF</code> <code>GeoTIFF</code> <code>LAS/LAZ</code> <code>E57</code> <code>OBJ</code> <code>GLTF/GLB</code>
 </p>
 
-## Twelve live builds. Click one, it opens in your browser.
+## Fourteen live builds. Click one, it opens in your browser.
 
 Some are sites we captured for clients, the rest we built ourselves to show that the process does not care what the subject is. Nothing to install, no licence to buy.
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="https://aeromine-evacuation-patent.vercel.app/scenario/lato"><img src="assets/demos/evacuation.jpg" alt="Interactive evacuation system on the Lato quarry: a fire zone and the computed safe route to the assembly point" /></a><br /><sub><b>Interactive Evacuation System</b> · <i>newest, Sep 2026</i><br />Trigger a fire on a raw 894,350-triangle drone mesh and get the safe way out</sub></td>
+    <td width="50%" align="center"><a href="https://3d.aeromine.gr/"><img src="assets/demos/plans-to-3d.jpg" alt="A two-storey house built in 3D from its 2D floor plan, with furniture, terraces and per-floor views" /></a><br /><sub><b>Plans to 3D</b> · <i>newest, Oct 2026</i><br />A 2D floor plan becomes a furnished 3D house, per floor, with the plan's own measurements</sub></td>
+    <td width="50%" align="center"><a href="https://www.aeromine.gr/figures/photos-to-twin.html"><img src="assets/demos/figures.jpg" alt="Isometric explainer figure: a drone photographs a site and the digital twin builds up in gold" /></a><br /><sub><b>Explainer Figures</b> · <i>Oct 2026</i><br />Interactive drawings of how the work is done: <a href="https://www.aeromine.gr/figures/photos-to-twin.html">photos to twin</a> · <a href="https://www.aeromine.gr/figures/plans-to-3d.html">plans to 3D</a></sub></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://aeromine-evacuation-patent.vercel.app/scenario/lato"><img src="assets/demos/evacuation.jpg" alt="Interactive evacuation system on the Lato quarry: a fire zone and the computed safe route to the assembly point" /></a><br /><sub><b>Interactive Evacuation System</b> · <i>Sep 2026</i><br />Trigger a fire on a raw 894,350-triangle drone mesh and get the safe way out</sub></td>
     <td width="50%" align="center"><a href="https://aeromine-3d-lato.vercel.app/"><img src="assets/demos/lato-quarry.jpg" alt="Lato quarry 3D facility map with keypoints" /></a><br /><sub><b>Lato Quarry</b> · <i>Mar 2026</i><br />The historic Galatsi quarry, inactive since 1976, as a 3D facility map</sub></td>
   </tr>
 </table>
@@ -102,12 +112,14 @@ Some are sites we captured for clients, the rest we built ourselves to show that
 
 <p align="center"><sub><b>Where it started, Feb 2026:</b> <a href="https://aeromine-3d-logo.vercel.app/">3D Logo</a> · <a href="https://aeromine-3d-services.vercel.app/">Services Cube</a> · <a href="https://aeromine-3-d-viewer-app-evacuation.vercel.app/">Evacuation Mini House</a> · <a href="https://aeromine-3d-viewer.vercel.app/">glTF Viewer</a> (drop in your own model)</sub></p>
 
+<p align="center"><sub><b>360° end to end, client work so no public demo:</b> we shoot it, our own 360° editor turns the raw photos into a ready tour, and we host it on our own subdomain. One private link per property, it plays on phone and desktop, nothing to install.</sub></p>
+
 <details>
-<summary><b>Shipping log</b>: twelve builds in eight months</summary>
+<summary><b>Shipping log</b>: fourteen builds in nine months</summary>
 <br />
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'fontFamily':'-apple-system,Segoe UI,Helvetica,Arial,sans-serif','cScale0':'#233F48','cScaleLabel0':'#F5F7F9','cScale1':'#2F5663','cScaleLabel1':'#F5F7F9','cScale2':'#6B4C0A','cScaleLabel2':'#FDF6C0','cScale3':'#8C640C','cScaleLabel3':'#FDF6C0','cScale4':'#B08010','cScaleLabel4':'#1C2120','cScale5':'#E8B84B','cScaleLabel5':'#1C2120'}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'-apple-system,Segoe UI,Helvetica,Arial,sans-serif','cScale0':'#233F48','cScaleLabel0':'#F5F7F9','cScale1':'#2F5663','cScaleLabel1':'#F5F7F9','cScale2':'#6B4C0A','cScaleLabel2':'#FDF6C0','cScale3':'#8C640C','cScaleLabel3':'#FDF6C0','cScale4':'#B08010','cScaleLabel4':'#1C2120','cScale5':'#E8B84B','cScaleLabel5':'#1C2120','cScale6':'#F2D27A','cScaleLabel6':'#1C2120'}}}%%
 timeline
     Feb 2026 : 3D Logo : Services Cube : Evacuation Mini House : glTF Viewer
     Mar 2026 : Mall Map : Lato Quarry : Open Office : Open Pit
@@ -115,6 +127,7 @@ timeline
     Jul 2026 : Olive Farm
     Aug 2026 : Wind Turbines
     Sep 2026 : Evacuation System
+    Oct 2026 : Plans to 3D : Explainer Figures
 ```
 
 </details>
