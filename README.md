@@ -115,7 +115,7 @@ More films on [our LinkedIn page](https://www.linkedin.com/company/aeromine-info
 <table>
   <tr>
     <td width="50%" align="center"><a href="https://evac.aeromine.gr/scenario/lato"><img src="assets/demos/evacuation.jpg" alt="Interactive evacuation system on the Lato quarry: a fire zone and the computed safe route to the assembly point" /></a><br /><sub><b>Interactive Evacuation System</b> · <i>Sep 2026</i><br />Trigger a fire on a raw 894,350-triangle drone mesh and get the safe way out</sub></td>
-    <td width="50%" align="center"><a href="https://aeromine-3d-lato.vercel.app/"><img src="assets/demos/lato-quarry.jpg" alt="Lato quarry 3D facility map with keypoints" /></a><br /><sub><b>Lato Quarry</b> · <i>Mar 2026</i><br />The historic Galatsi quarry, inactive since 1976, as a 3D facility map</sub></td>
+    <td width="50%" align="center"><a href="https://lato.aeromine.gr/"><img src="assets/demos/lato-quarry.jpg" alt="Lato quarry 3D facility map with keypoints" /></a><br /><sub><b>Lato Quarry</b> · <i>Mar 2026</i><br />The historic Galatsi quarry, inactive since 1976, as a 3D facility map</sub></td>
   </tr>
 </table>
 <table>
