@@ -91,6 +91,27 @@ Some are sites we captured for clients, the rest we built ourselves to show that
     <td width="50%" align="center"><a href="https://www.aeromine.gr/figures/photos-to-twin.html"><img src="assets/demos/figures.jpg" alt="Isometric explainer figure: a drone photographs a site and the digital twin builds up in gold" /></a><br /><sub><b>Explainer Figures</b> · <i>Oct 2026</i><br />Interactive drawings of how the work is done: <a href="https://www.aeromine.gr/figures/photos-to-twin.html">photos to twin</a> · <a href="https://www.aeromine.gr/figures/plans-to-3d.html">plans to 3D</a></sub></td>
   </tr>
 </table>
+
+<details>
+<summary><b>Watch</b>: both figures as short films, and a real gas-pipeline trench from the drone</summary>
+<br />
+
+**Photos to twin** · 12 s
+
+https://github.com/user-attachments/assets/2747f655-a9a4-40cb-b7be-50a052d2c020
+
+**Plans to 3D** · 14 s
+
+https://github.com/user-attachments/assets/9a4d56f0-783b-43d1-a70d-5cf13b6595ad
+
+**Gas-pipeline trench, 10.9M points** · 30 s, with sound
+
+https://github.com/user-attachments/assets/0e3bba2f-1492-4df9-884e-798900933e0b
+
+More films on [our LinkedIn page](https://www.linkedin.com/company/aeromine-info).
+
+</details>
+
 <table>
   <tr>
     <td width="50%" align="center"><a href="https://aeromine-evacuation-patent.vercel.app/scenario/lato"><img src="assets/demos/evacuation.jpg" alt="Interactive evacuation system on the Lato quarry: a fire zone and the computed safe route to the assembly point" /></a><br /><sub><b>Interactive Evacuation System</b> · <i>Sep 2026</i><br />Trigger a fire on a raw 894,350-triangle drone mesh and get the safe way out</sub></td>
