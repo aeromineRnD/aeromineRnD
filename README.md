@@ -114,24 +114,24 @@ More films on [our LinkedIn page](https://www.linkedin.com/company/aeromine-info
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="https://aeromine-evacuation-patent.vercel.app/scenario/lato"><img src="assets/demos/evacuation.jpg" alt="Interactive evacuation system on the Lato quarry: a fire zone and the computed safe route to the assembly point" /></a><br /><sub><b>Interactive Evacuation System</b> · <i>Sep 2026</i><br />Trigger a fire on a raw 894,350-triangle drone mesh and get the safe way out</sub></td>
+    <td width="50%" align="center"><a href="https://evac.aeromine.gr/scenario/lato"><img src="assets/demos/evacuation.jpg" alt="Interactive evacuation system on the Lato quarry: a fire zone and the computed safe route to the assembly point" /></a><br /><sub><b>Interactive Evacuation System</b> · <i>Sep 2026</i><br />Trigger a fire on a raw 894,350-triangle drone mesh and get the safe way out</sub></td>
     <td width="50%" align="center"><a href="https://aeromine-3d-lato.vercel.app/"><img src="assets/demos/lato-quarry.jpg" alt="Lato quarry 3D facility map with keypoints" /></a><br /><sub><b>Lato Quarry</b> · <i>Mar 2026</i><br />The historic Galatsi quarry, inactive since 1976, as a 3D facility map</sub></td>
   </tr>
 </table>
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://aeromine-3d-open-pit.vercel.app/"><img src="assets/demos/open-pit.jpg" alt="Open pit mine 3D map" /></a><br /><sub><b>Open Pit</b> · stockpile map</sub></td>
-    <td width="33%" align="center"><a href="https://aeromine-3d-wind-turbines.vercel.app/"><img src="assets/demos/wind-farm.jpg" alt="Wind farm 3D map" /></a><br /><sub><b>Wind Farm</b> · turbine & blade condition</sub></td>
-    <td width="33%" align="center"><a href="https://aeromine-3d-real-estate.vercel.app/"><img src="assets/demos/real-estate.jpg" alt="Residential complex 3D viewer" /></a><br /><sub><b>Residential Complex</b> · per-floor plans</sub></td>
+    <td width="33%" align="center"><a href="https://openpit.aeromine.gr/"><img src="assets/demos/open-pit.jpg" alt="Open pit mine 3D map" /></a><br /><sub><b>Open Pit</b> · stockpile map</sub></td>
+    <td width="33%" align="center"><a href="https://windfarm.aeromine.gr/"><img src="assets/demos/wind-farm.jpg" alt="Wind farm 3D map" /></a><br /><sub><b>Wind Farm</b> · turbine & blade condition</sub></td>
+    <td width="33%" align="center"><a href="https://realestate.aeromine.gr/"><img src="assets/demos/real-estate.jpg" alt="Residential complex 3D viewer" /></a><br /><sub><b>Residential Complex</b> · per-floor plans</sub></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="https://aeromine-3-d-olive-trees-farm.vercel.app/"><img src="assets/demos/olive-farm.jpg" alt="Olive farm 3D map" /></a><br /><sub><b>Olive Farm</b> · grove & materials map</sub></td>
-    <td width="33%" align="center"><a href="https://aeromine-3d-mall-map.vercel.app/"><img src="assets/demos/mall.jpg" alt="Mall 3D map" /></a><br /><sub><b>Mall Map</b> · indoor wayfinding</sub></td>
-    <td width="33%" align="center"><a href="https://aeromine-3d-open-office.vercel.app/"><img src="assets/demos/open-office.jpg" alt="Open office 3D fire-safety map" /></a><br /><sub><b>Open Office</b> · fire-safety map</sub></td>
+    <td width="33%" align="center"><a href="https://olivefarm.aeromine.gr/"><img src="assets/demos/olive-farm.jpg" alt="Olive farm 3D map" /></a><br /><sub><b>Olive Farm</b> · grove & materials map</sub></td>
+    <td width="33%" align="center"><a href="https://mall.aeromine.gr/"><img src="assets/demos/mall.jpg" alt="Mall 3D map" /></a><br /><sub><b>Mall Map</b> · indoor wayfinding</sub></td>
+    <td width="33%" align="center"><a href="https://office.aeromine.gr/"><img src="assets/demos/open-office.jpg" alt="Open office 3D fire-safety map" /></a><br /><sub><b>Open Office</b> · fire-safety map</sub></td>
   </tr>
 </table>
 
-<p align="center"><sub><b>Where it started, Feb 2026:</b> <a href="https://aeromine-3d-logo.vercel.app/">3D Logo</a> · <a href="https://aeromine-3d-services.vercel.app/">Services Cube</a> · <a href="https://aeromine-3-d-viewer-app-evacuation.vercel.app/">Evacuation Mini House</a> · <a href="https://aeromine-3d-viewer.vercel.app/">glTF Viewer</a> (drop in your own model)</sub></p>
+<p align="center"><sub><b>Where it started, Feb 2026:</b> <a href="https://logo.aeromine.gr/">3D Logo</a> · <a href="https://cube.aeromine.gr/">Services Cube</a> · <a href="https://minihouse.aeromine.gr/">Evacuation Mini House</a> · <a href="https://viewer.aeromine.gr/">glTF Viewer</a> (drop in your own model)</sub></p>
 
 <p align="center"><sub><b>360° end to end, client work so no public demo:</b> we shoot it, our own 360° editor turns the raw photos into a ready tour, and we host it on our own subdomain. One private link per property, it plays on phone and desktop, nothing to install.</sub></p>
 
