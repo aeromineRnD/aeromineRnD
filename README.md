@@ -115,19 +115,19 @@ More films on [our LinkedIn page](https://www.linkedin.com/company/aeromine-info
 <table>
   <tr>
     <td width="50%" align="center"><a href="https://evac.aeromine.gr/scenario/lato"><img src="assets/demos/evacuation.jpg" alt="Interactive evacuation system on the Lato quarry: a fire zone and the computed safe route to the assembly point" /></a><br /><sub><b>Interactive Evacuation System</b> · <i>Sep 2026</i><br />Trigger a fire on a raw 894,350-triangle drone mesh and get the safe way out</sub></td>
-    <td width="50%" align="center"><a href="https://lato.aeromine.gr/"><img src="assets/demos/lato-quarry.jpg" alt="Lato quarry in 3D, flown February 2026" /></a><br /><sub><b>Lato Quarry</b> · <i>Mar 2026</i><br />The historic Galatsi quarry, inactive since 1976: points on the model, distance, area and height</sub></td>
+    <td width="50%" align="center"><a href="https://lato.aeromine.gr/"><img src="assets/demos/lato-quarry-2026-12.jpg" alt="Lato quarry in 3D, flown February 2026" /></a><br /><sub><b>Lato Quarry</b> · <i>Mar 2026</i><br />The historic Galatsi quarry, inactive since 1976: points on the model, distance, area and height</sub></td>
   </tr>
 </table>
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://openpit.aeromine.gr/"><img src="assets/demos/open-pit.jpg" alt="Working quarry in 3D with its stockpiles" /></a><br /><sub><b>Quarry</b> · stockpiles, with an IoT volume example</sub></td>
-    <td width="33%" align="center"><a href="https://windfarm.aeromine.gr/"><img src="assets/demos/wind-farm.jpg" alt="Wind farm in 3D on the terrain, with the turbine areas marked" /></a><br /><sub><b>Wind Farm</b> · drone inspection, and what a blade fault costs</sub></td>
+    <td width="33%" align="center"><a href="https://openpit.aeromine.gr/"><img src="assets/demos/open-pit-2026-12.jpg" alt="Working quarry in 3D with its stockpiles" /></a><br /><sub><b>Quarry</b> · stockpiles, with an IoT volume example</sub></td>
+    <td width="33%" align="center"><a href="https://windfarm.aeromine.gr/"><img src="assets/demos/wind-farm-2026-12.jpg" alt="Wind farm in 3D on the terrain, with the turbine areas marked" /></a><br /><sub><b>Wind Farm</b> · drone inspection, and what a blade fault costs</sub></td>
     <td width="33%" align="center"><a href="https://realestate.aeromine.gr/"><img src="assets/demos/real-estate.jpg" alt="Residential complex 3D viewer" /></a><br /><sub><b>Residential Complex</b> · per-floor plans</sub></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="https://olivefarm.aeromine.gr/"><img src="assets/demos/olive-farm.jpg" alt="Plot of land in 3D with its boundary drawn on the model" /></a><br /><sub><b>Plot of Land</b> · boundary and area, flown June 2026</sub></td>
-    <td width="33%" align="center"><a href="https://mall.aeromine.gr/"><img src="assets/demos/mall.jpg" alt="Example shopping centre in 3D" /></a><br /><sub><b>Mall Map</b> · tap a shop, the camera goes there</sub></td>
-    <td width="33%" align="center"><a href="https://office.aeromine.gr/"><img src="assets/demos/open-office.jpg" alt="Open office in 3D with its extinguishers, exit signs and first-aid cabinet" /></a><br /><sub><b>Open Office</b> · fire-safety map</sub></td>
+    <td width="33%" align="center"><a href="https://olivefarm.aeromine.gr/"><img src="assets/demos/olive-farm-2026-12.jpg" alt="Plot of land in 3D with its boundary drawn on the model" /></a><br /><sub><b>Plot of Land</b> · boundary and area, flown June 2026</sub></td>
+    <td width="33%" align="center"><a href="https://mall.aeromine.gr/"><img src="assets/demos/mall-2026-12.jpg" alt="Example shopping centre in 3D" /></a><br /><sub><b>Mall Map</b> · tap a shop, the camera goes there</sub></td>
+    <td width="33%" align="center"><a href="https://office.aeromine.gr/"><img src="assets/demos/open-office-2026-12.jpg" alt="Open office in 3D with its extinguishers, exit signs and first-aid cabinet" /></a><br /><sub><b>Open Office</b> · fire-safety map</sub></td>
   </tr>
 </table>
 
